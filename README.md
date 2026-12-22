@@ -14,8 +14,9 @@ Dua cara pakai:
 
 ## 1. Pakai EXE (Windows, tanpa install)
 
-1. Unduh `AutoTL.Cli.zip` dari halaman [Releases](../../releases).
-2. Ekstrak ke folder mana pun.
+1. Unduh `AutoTL.Cli.exe` dari repo ini (disimpan via Git LFS — klik *Download raw*).
+   Atau clone: `git lfs install && git clone https://github.com/fahriff21-hue/epub-translate.git`
+2. Taruh EXE di folder mana pun.
 3. Unduh model NLLB (lihat bagian *Model* di bawah) dan taruh di `models/nllb-200-600M-onnx-ort`.
 4. Jalankan:
 
